@@ -1,6 +1,3 @@
-## De ontwerpen zijn het zelfde als in het vorige project. 
-https://github.com/WesleySchorel/lose-your-head-the-client-case/wiki/2.-Ontwerpen 
-
 ## Userflow
 ### Briefing (ontwerpkeuzes)
 Tijdens de briefing op de eerste dag van deze sprint hebben we de twee huidige designs die in het vorige semester als eind pruduct waren ingeleverd vergeleken met elkaar. We kwamen tot de conclusie dat flow van de website erg traag was. Vooral de stappen die je moest doorgaan op de website namen je niet erg mee. We spraken af dat we hier over na zouden denken en een verbeterd design zouden maken. 
