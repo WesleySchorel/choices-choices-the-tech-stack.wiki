@@ -14,3 +14,6 @@ Ik heb nog nooit gebruik gemaakt van Astro dus ik zocht waar ik documentatie kon
 Sanity leek mij een interessant framework, omdat het een erg vriendelijke uX heeft. Ik heb dus gekozen voor Sanity om te kijken wat mijn ervaringen en bevindingen zijn.
 
 ![image](https://github.com/WesleySchorel/choices-choices-the-tech-stack/assets/112857487/b111e3f2-6467-46ae-a5bf-4643bbcb0287)
+
+## Storie
+De storie dit ik met de nieuwe techstack zal bouwen is: Partners pagina - overzichtspagina; een pagina waarop alle partners zichtbaar zijn.
